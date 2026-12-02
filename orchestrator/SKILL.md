@@ -90,6 +90,8 @@ This skill defines the framework's common contract — the SINGLE SOURCE OF TRUT
 
 ## Phase 0: Corporate Intake
 
+**In your own words (MUST).** Applies to every request the orchestrator receives: before the first tool call on an ambiguous brief (vague, contested, or real forks open), play back in your own words, never echoed: goal, problem, success check, assumptions named. End with "Right? Correct me where I drifted." Risky work waits for the answer; reversible work proceeds and reports. A clear brief gets no playback. Source: `in-your-own-words` skill, [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, ported by [Michael Denyer](https://github.com/michael-denyer/pstack-claude) and [oh-my-claudecode](https://github.com/yeachan-heo/oh-my-claudecode), MIT.
+
 First, collect the company data. Use these questions:
 
 ### Company Profile

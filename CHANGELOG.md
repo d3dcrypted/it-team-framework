@@ -4,6 +4,7 @@
 
 ### Added
 
+- **In your own words (MUST).** Phase 0: on an ambiguous brief the orchestrator plays back goal, problem and success check before the first tool call. Adapted from pstack (Lauren Tan, MIT); credits in README.
 - **Worker checkpoint.** Every `delegate_task` brief (Phase 1 assessment, Phase 5 execution) tells the worker to append done / next / blockers to `<engagement-dir>/workers/<id>-state.md` after each step and to read it first if present. `engagement-state.md` only covered the orchestrator; a worker whose context was compressed mid-task had nothing to resume from. The file records progress, not evidence.
 
 ## [0.4.1] - 2026-11-26

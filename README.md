@@ -172,6 +172,10 @@ The API is a demo of the workflow order, with synthetic recommendations: in `pro
 
 Human thought, machine hand. The author set the direction, took the decisions and reviewed the result; an AI assistant produced the drafting, the code and the prose in this file. Mistakes are the author's.
 
+## Credits
+
+The orchestrator's "in your own words" rule is adapted from the `in-your-own-words` skill in [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, ported by [Michael Denyer](https://github.com/michael-denyer/pstack-claude) and [oh-my-claudecode](https://github.com/yeachan-heo/oh-my-claudecode), MIT.
+
 ## Contributing
 
 Repository workflow, branch naming, pull requests, validation, commit messages, and release rules are documented in [`CONTRIBUTING.md`](CONTRIBUTING.md).
