@@ -2,7 +2,7 @@
 name: it-team-cloud
 description: "Use when assessing cloud: FinOps, migration, Azure/AWS/GCP."
 category: cloud
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

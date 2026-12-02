@@ -2,7 +2,7 @@
 name: it-team-budget
 description: Use when assessing IT budget, licensing, and procurement.
 category: budget-procurement
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

@@ -2,7 +2,7 @@
 name: it-team-data
 description: "Use when assessing data: storage, backup 3-2-1, governance."
 category: data-infrastructure
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

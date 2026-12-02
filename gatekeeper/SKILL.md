@@ -1,7 +1,7 @@
 ---
 name: it-team-gatekeeper
 description: Use when reviewing recommendations for security and risk.
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

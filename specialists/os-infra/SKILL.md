@@ -2,7 +2,7 @@
 name: it-team-os-infra
 description: Use when assessing OS, server, hypervisor infra.
 category: infrastructure
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

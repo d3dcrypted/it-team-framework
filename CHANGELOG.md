@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- **Worker checkpoint.** Every `delegate_task` brief (Phase 1 assessment, Phase 5 execution) tells the worker to append done / next / blockers to `<engagement-dir>/workers/<id>-state.md` after each step and to read it first if present. `engagement-state.md` only covered the orchestrator; a worker whose context was compressed mid-task had nothing to resume from. The file records progress, not evidence.
+
 ## [0.4.1] - 2026-11-26
 
 ### Fixed

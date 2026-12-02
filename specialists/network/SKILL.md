@@ -2,7 +2,7 @@
 name: it-team-network
 description: Use when assessing LAN/WAN/VPN, firewall, segmentation.
 category: network
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

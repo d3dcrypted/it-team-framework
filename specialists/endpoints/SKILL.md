@@ -2,7 +2,7 @@
 name: it-team-endpoints
 description: "Use when assessing endpoints: MDM, SOE, VDI, lifecycle."
 category: endpoints
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

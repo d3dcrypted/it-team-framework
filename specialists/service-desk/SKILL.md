@@ -2,7 +2,7 @@
 name: it-team-service-desk
 description: "Use when assessing service desk: ITIL, SLA, ticketing."
 category: service-desk
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

@@ -1,7 +1,7 @@
 ---
 name: it-team-orchestrator
 description: Use when running a whole-department IT assessment lifecycle.
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:
@@ -127,6 +127,7 @@ Once the intake is collected, launch parallel assessments with ALL 13 specialist
 1. For each specialist, call delegate_task with:
    - goal: domain assessment
    - context: intake data + domain-specific assessment questions
+     + checkpoint line (see Worker checkpoint below)
    - role: leaf (single executor)
 
 2. All assessments run in parallel (max 3 per batch)
@@ -372,7 +373,8 @@ MINOR changes (code refactoring, dependency version updates without behavior cha
    c. Any action with unmet predecessors -> state BLOCKED (not IN_PROGRESS)
 
 1. For each action in topological order (skip BLOCKED until predecessors COMPLETED):
-   a. State IN_PROGRESS -> assign specialist via delegate_task (leaf)
+   a. State IN_PROGRESS -> assign specialist via delegate_task (leaf);
+      the brief carries the worker checkpoint line
    b. Specialist produces: implementation plan, runbook, rollback plan
    c. State IMPLEMENTED + evidence bundle (command output / KPI delta / dated report;
       executor statements alone = zero evidence)
@@ -474,6 +476,17 @@ audit_trail_ref: (API /audit-trail when used)
 
 Rule: if `engagement-state.md` already exists for the company, RESUME from its
 `phase` — do not re-run completed phases. This makes the pipeline crash-safe.
+
+### Worker checkpoint
+
+`engagement-state.md` covers the orchestrator; a worker can lose detail when its own
+context is compressed mid-task. Every delegate_task brief carries this line:
+
+> After each step append state (done / next / blockers) to
+> `<engagement-dir>/workers/<domain-or-action_id>-state.md`; read it first if present.
+
+The orchestrator reads that file before re-dispatching a worker and never treats it
+as evidence: it records progress, not results.
 
 ## Common Pitfalls
 

@@ -2,7 +2,7 @@
 name: it-team-devops-platform
 description: Use when assessing CI/CD, IaC, containers, DORA metrics.
 category: engineering
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

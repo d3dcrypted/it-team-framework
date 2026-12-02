@@ -2,7 +2,7 @@
 name: it-team-security
 description: "Use when assessing security posture: GDPR, ISO27001, IR."
 category: security
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

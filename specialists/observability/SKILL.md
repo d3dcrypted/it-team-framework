@@ -2,7 +2,7 @@
 name: it-team-observability
 description: Use when assessing monitoring, logging, alerting, SLOs.
 category: operations
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

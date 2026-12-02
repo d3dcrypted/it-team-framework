@@ -2,7 +2,7 @@
 name: it-team-identity-access
 description: "Use when assessing IAM: MFA, PAM, JML, SSO, governance."
 category: security
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

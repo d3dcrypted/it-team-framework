@@ -1,7 +1,7 @@
 ---
 name: it-team-validator
 description: Use when validating completed actions with evidence.
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:

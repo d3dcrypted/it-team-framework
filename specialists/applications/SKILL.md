@@ -2,7 +2,7 @@
 name: it-team-applications
 description: Use when assessing the enterprise applications portfolio.
 category: applications
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:
