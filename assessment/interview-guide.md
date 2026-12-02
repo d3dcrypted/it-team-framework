@@ -1,7 +1,7 @@
 ---
 name: it-team-interview-guide
 description: Use when interviewing for an IT department AS-IS assessment.
-version: 0.3.0
+version: 0.4.1
 author: Hermes Agent
 license: MIT
 metadata:
