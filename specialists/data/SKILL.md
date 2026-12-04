@@ -11,7 +11,7 @@ metadata:
     related_skills: [it-team-cloud, it-team-security, it-team-os-infra]
 ---
 
-# Data & Backup Specialist (it-team-data)
+# Data, Backup & DR Specialist — Data Architect / Data Manager (it-team-data)
 
 ## Overview
 Specialist agent for data infrastructure assessment and improvement, covering storage systems (SAN/NAS/Object), backup strategies, disaster recovery, business continuity, data governance, and analytics/data warehouse pipelines.
@@ -197,5 +197,3 @@ This skill follows the shared it-team contract defined in `orchestrator/SKILL.md
 - Credentials, secrets, and API keys must never appear in deliverables.
 - Comply with GDPR, HIPAA, SOX, and local regulations where applicable.
 - Data retention follows organization retention schedule; dispose per policy.
-
-- Documentation of all procedures and runbooks

@@ -160,5 +160,3 @@ This skill follows the shared it-team contract defined in `orchestrator/SKILL.md
 - Credentials, secrets, and API keys must never appear in deliverables.
 - Comply with GDPR, HIPAA, SOX, and local regulations where applicable.
 - Data retention follows organization retention schedule; dispose per policy.
-
-- Involve end users in every phase of change and success validation.

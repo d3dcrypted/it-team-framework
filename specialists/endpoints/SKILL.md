@@ -11,7 +11,7 @@ metadata:
     related_skills: [it-team-os-infra, it-team-service-desk, it-team-security]
 ---
 
-# Endpoint & Devices Specialist — it-team-endpoints
+# Endpoints Specialist — Endpoint Engineer (it-team-endpoints)
 
 Use this skill when you need to assess, design, or improve endpoint and device management for workstations, mobile devices, printers, and virtual desktops. Covers MDM strategy, SOE standardization, hardware lifecycle, BYOD policy, and VDI assessment.
 
@@ -244,9 +244,6 @@ autopilot note: If supported by hardware/HP/DEP/Apple DEP, enable Autopilot for 
 - Align hardware lifecycle with finance and security for EOL handling and cost control.
 - Regularly review OS fragmentation and retire unsupported versions to reduce risk.
 - Balance user experience with security; use conditional access to protect corporate data on personal devices.
-
----
-*Created for the it-team-endpoints skill. Tailor steps, OKRs, and SLAs to your organization's size, tooling, and risk appetite.*
 
 ---
 
