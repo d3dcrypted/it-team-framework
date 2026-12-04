@@ -13,7 +13,7 @@ metadata:
 
 # Cloud Specialist — Cloud Architect
 
-Domain: IaaS/PaaS/SaaS cloud (Azure, AWS, GCP), landing zone, migration, cost optimization (FinOps), hybrid cloud, cloud governance.
+Domain: `Cloud` (canonical name). Covers IaaS/PaaS/SaaS cloud (Azure, AWS, GCP), landing zone, migration, cost optimization, hybrid cloud and cloud governance.
 
 ## Assessment Protocol
 

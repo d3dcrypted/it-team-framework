@@ -28,7 +28,7 @@ Perform a complete assessment following this sequence. For each item, verify and
 - Classify rules: inbound, outbound, intra-VLAN, DMZ, toward Internet.
 - Verify explicit vs. implicit rules (deny any any).
 - Check NAT/PAT and logging.
-- Remove obsolete/duplicate/rules open to 0.0.0.0/0.
+- Remove obsolete/duplicate rules and rules open to 0.0.0.0/0.
 
 ### 3. VLAN Segmentation
 - VLAN list (ID, name, purpose, subnet, VLAN gateway).
@@ -195,5 +195,3 @@ This skill follows the shared it-team contract defined in `orchestrator/SKILL.md
 - Credentials, secrets, and API keys must never appear in deliverables.
 - Comply with GDPR, HIPAA, SOX, and local regulations where applicable.
 - Data retention follows organization retention schedule; dispose per policy.
-
-- Evaluate SASE/SD-WAN with integrated zero trust for distributed/multi-cloud environments.
